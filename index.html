@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>বাংলার আম | বাংলার খাঁটি সুস্বাদু আম</title>
+  <meta name="description"
+    content="১০০% খাঁটি ও প্রাকৃতিক আম — হিমসাগর, ল্যাংড়া, ফজলি, আম্রপালি, কেশর। সারা দেশে ডেলিভারি।" />
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml" />
+
+  <!-- Bangla font: Hind Siliguri (body) + Baloo Da 2 (heading) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CLI output (npm run build) -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="bg-gradient-to-b from-lime-50 via-brand-50 to-lime-100 font-sans text-brand-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-40">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 pr-3 sm:pr-6">
+      <!-- Logo pill -->
+      <a href="#home"
+        class="flex items-center gap-2 rounded-br-[2rem] rounded-tr-[2rem] bg-white/95 py-2 pl-4 pr-6 shadow-card sm:pl-8">
+        <img src="assets/images/logo.webp" decoding="async"
+          onerror="this.onerror=null;this.src='assets/images/logo.svg'" alt="বাংলার আম লোগো"
+          class="h-10 w-10 object-contain sm:h-12 sm:w-12" loading="lazy" />
+        <div class="leading-tight">
+          <p class="font-display text-xl font-extrabold text-brand-700 sm:text-2xl">বাংলার আম</p>
+          <p class="hidden text-[11px] font-semibold text-brand-900 sm:block">প্রকৃতির দান, সুস্বাদের উৎসব</p>
+        </div>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav id="desktopNav"
+        class="hidden items-center gap-1 rounded-full bg-white/90 px-2 py-1.5 text-sm font-semibold shadow-card lg:flex">
+        <a href="#home" class="nav-link rounded-full bg-brand-100 px-4 py-1.5 text-brand-700">হোম</a>
+        <a href="#about" class="nav-link rounded-full px-4 py-1.5 hover:bg-brand-50">আম সম্পর্কে</a>
+        <a href="#varieties" class="nav-link rounded-full px-4 py-1.5 hover:bg-brand-50">আমের জাত</a>
+        <a href="#packaging" class="nav-link rounded-full px-4 py-1.5 hover:bg-brand-50">প্যাকেজিং</a>
+        <a href="#order" class="nav-link rounded-full px-4 py-1.5 hover:bg-brand-50">অর্ডার করুন</a>
+        <a href="#contact" class="nav-link rounded-full px-4 py-1.5 hover:bg-brand-50">যোগাযোগ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Cart button (count updates from JS) -->
+        <a href="#order"
+          class="mt-5 hidden lg:inline-flex items-center gap-2 rounded-full bg-brand-700 px-6 py-2.5 text-sm font-bold text-white shadow-card transition hover:bg-brand-800 sm:text-md">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-2.3 4.3A1 1 0 005.6 19H19" />
+          </svg>
+          এখনই অর্ডার করুন →
+        </a>
+        <!-- Hamburger -->
+        <button id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false"
+          class="grid h-10 w-10 place-items-center rounded-full bg-white shadow-card lg:hidden">
+          <svg class="h-6 w-6 text-brand-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <nav id="mobileNav"
+      class="mx-3 mt-2 hidden flex-col rounded-2xl bg-white p-3 text-base font-semibold shadow-card lg:hidden">
+      <a href="#home" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">হোম</a>
+      <a href="#about" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">আম সম্পর্কে</a>
+      <a href="#varieties" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">আমের জাত</a>
+      <a href="#packaging" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">প্যাকেজিং</a>
+      <a href="#order" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">অর্ডার করুন</a>
+      <a href="#contact" class="rounded-xl px-4 py-2.5 hover:bg-brand-50">যোগাযোগ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home"
+      class="relative -mt-16 overflow-hidden bg-gradient-to-b from-brand-200/70 via-lime-100 to-transparent pb-10 pt-24 sm:pt-28">
+      <img src="assets/images/leaf.webp" alt="" aria-hidden="true"
+        class="pointer-events-none absolute -left-6 top-24 h-40 w-20 rotate-[25deg] opacity-80 sm:h-56 sm:w-28"
+        loading="lazy" decoding="async" />
+      <img src="assets/images/leaf.webp" alt="" aria-hidden="true"
+        class="pointer-events-none absolute -right-6 top-40 h-40 w-20 -rotate-[30deg] opacity-80 sm:h-56 sm:w-28"
+        loading="lazy" decoding="async" />
+
+      <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+
+        <!-- Image + badge -->
+        <div class="relative lg:min-h-[560px]">
+          <img src="assets/images/hero-2.png" fetchpriority="high" decoding="async"
+            onerror="this.onerror=null;this.src='assets/images/hero-basket.svg'" alt="ঝুড়িভর্তি পাকা আম"
+            class="block w-full h-auto lg:absolute lg:inset-0 lg:h-full lg:object-cover" />
+        </div>
+
+        <!-- Text -->
+        <div
+          class="relative z-10 mt-6 flex flex-col items-start justify-center gap-1.5 px-1 sm:px-2 lg:absolute lg:top-0 lg:left-0 lg:right-0 lg:bottom-0 lg:pl-10 lg:mt-0 lg:max-w-lg lg:gap-3 lg:px-0 bg-gradient-to-r from-brand-100 lg:to-transparent lg:via-brand-50">
+
+          <h1 class="font-display font-extrabold leading-[1.05] drop-shadow-sm">
+            <span class="block text-4xl text-brand-900 sm:text-5xl">বাংলার খাঁটি</span>
+            <span class="block text-6xl text-brand-600 sm:text-7xl lg:text-8xl">সুস্বাদু <span
+                class="text-mango-600">আম</span></span>
+          </h1>
+
+          <p class="mt-3 font-display text-xl font-bold text-brand-900 sm:text-2xl">
+            প্রকৃতির দান, সুস্বাদের উপহার
+          </p>
+
+          <ul class="mt-3 space-y-1.5 text-base font-medium sm:text-lg">
+            <li class="flex items-center gap-2"><span
+                class="grid h-5 w-5 place-items-center rounded-full bg-brand-600 text-xs text-white">✓</span>১০০% খাঁটি
+              ও প্রাকৃতিক</li>
+            <li class="flex items-center gap-2"><span
+                class="grid h-5 w-5 place-items-center rounded-full bg-brand-600 text-xs text-white">✓</span>কোনো ভেজাল
+              নেই</li>
+            <li class="flex items-center gap-2"><span
+                class="grid h-5 w-5 place-items-center rounded-full bg-brand-600 text-xs text-white">✓</span>দেশজ
+              ঐতিহ্যের স্বাদ</li>
+          </ul>
+
+          <a href="#order"
+            class="mt-5 inline-flex items-center gap-2 rounded-full bg-brand-700 px-6 py-2.5 text-base font-bold text-white shadow-card transition hover:bg-brand-800 sm:text-lg">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-2.3 4.3A1 1 0 005.6 19H19" />
+            </svg>
+            এখনই অর্ডার করুন →
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+
+
+    <!-- ===================== VARIETIES ===================== -->
+    <section id="varieties" class="mx-auto max-w-7xl px-4 py-6 sm:px-8">
+      <div class="mb-4 flex items-center justify-center gap-3">
+        <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 rotate-90" loading="lazy"
+          decoding="async" />
+        <h2 class="font-display text-2xl font-extrabold text-brand-700 sm:text-3xl">আমাদের জনপ্রিয় জাত</h2>
+        <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 -rotate-90" loading="lazy"
+          decoding="async" />
+      </div>
+      <!-- JS fills this grid from the mango data list -->
+      <div id="varietyGrid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5"></div>
+    </section>
+
+    <!-- ===================== PACKAGING ===================== -->
+    <section id="packaging" class="mx-auto max-w-7xl px-4 py-4 sm:px-8">
+      <div class="rounded-3xl bg-gradient-to-b from-lime-100 to-brand-50 px-4 py-6 shadow-card sm:px-8">
+        <div class="flex items-center justify-center gap-3">
+          <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 rotate-90" loading="lazy"
+            decoding="async" />
+          <h2 class="font-display text-2xl font-extrabold text-brand-700 sm:text-3xl">আম প্যাকেজিং প্রক্রিয়া</h2>
+          <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 -rotate-90" loading="lazy"
+            decoding="async" />
+        </div>
+        <p class="mb-5 mt-1 text-center text-sm font-semibold sm:text-base">— সতেজতা ধরে রাখতে আমরা নিই বিশেষ প্রক্রিয়া
+          —</p>
+
+        <ol class="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5 lg:gap-0">
+          <li class="relative flex flex-col items-center text-center">
+            <img src="assets/images/step1.webp" alt="বাগান থেকে সেরা আম সংগ্রহ" loading="lazy"
+              class="h-24 w-24 rounded-full object-cover shadow-card ring-4 ring-white transition duration-300 hover:scale-110 hover:-rotate-3 sm:h-28 sm:w-28"
+              decoding="async" />
+            <p class="mt-2 text-sm font-semibold">১. বাগান থেকে<br />সেরা আম সংগ্রহ</p>
+            <span class="absolute -right-1 top-8 hidden text-2xl font-bold text-brand-700 lg:block">›</span>
+          </li>
+          <li class="relative flex flex-col items-center text-center">
+            <img src="assets/images/step2.webp" alt="আম ধোয়া ও পরিষ্কার করা" loading="lazy"
+              class="h-24 w-24 rounded-full object-cover shadow-card ring-4 ring-white transition duration-300 hover:scale-110 hover:-rotate-3 sm:h-28 sm:w-28"
+              decoding="async" />
+            <p class="mt-2 text-sm font-semibold">২. ধোয়া ও<br />পরিষ্কার করা</p>
+            <span class="absolute -right-1 top-8 hidden text-2xl font-bold text-brand-700 lg:block">›</span>
+          </li>
+          <li class="relative flex flex-col items-center text-center">
+            <img src="assets/images/step3.webp" alt="যত্নসহকারে প্যাকিং" loading="lazy"
+              class="h-24 w-24 rounded-full object-cover shadow-card ring-4 ring-white transition duration-300 hover:scale-110 hover:-rotate-3 sm:h-28 sm:w-28"
+              decoding="async" />
+            <p class="mt-2 text-sm font-semibold">৩. যত্নসহকারে<br />প্যাকিং</p>
+            <span class="absolute -right-1 top-8 hidden text-2xl font-bold text-brand-700 lg:block">›</span>
+          </li>
+          <li class="relative flex flex-col items-center text-center">
+            <img src="assets/images/step4.webp" alt="সুরক্ষিত প্যাকেট" loading="lazy"
+              class="h-24 w-24 rounded-full object-cover shadow-card ring-4 ring-white transition duration-300 hover:scale-110 hover:-rotate-3 sm:h-28 sm:w-28"
+              decoding="async" />
+            <p class="mt-2 text-sm font-semibold">৪. সুরক্ষিত প্যাকেট<br />পাঠানো</p>
+            <span class="absolute -right-1 top-8 hidden text-2xl font-bold text-brand-700 lg:block">›</span>
+          </li>
+          <li class="flex flex-col items-center text-center">
+            <img src="assets/images/step5.webp" alt="দ্রুত ডেলিভারি ভ্যান" loading="lazy"
+              class="h-24 w-24 rounded-full object-cover shadow-card ring-4 ring-white transition duration-300 hover:scale-110 hover:-rotate-3 sm:h-28 sm:w-28"
+              decoding="async" />
+            <p class="mt-2 text-sm font-semibold">৫. দ্রুত ডেলিভারি</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS SLIDER ===================== -->
+    <section id="about" class="mx-auto max-w-7xl px-4 py-6 sm:px-8">
+      <div class="mb-4 flex items-center justify-center gap-3">
+        <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 rotate-90" loading="lazy"
+          decoding="async" />
+        <h2 class="font-display text-2xl font-extrabold text-brand-700 sm:text-3xl">আমাদের গ্রাহকদের মতামত</h2>
+        <img src="assets/images/leaf.webp" alt="" aria-hidden="true" class="h-6 w-4 -rotate-90" loading="lazy"
+          decoding="async" />
+      </div>
+
+      <div class="relative flex items-center gap-2 sm:gap-3">
+        <button id="prevReview" aria-label="আগের রিভিউ"
+          class="z-10 grid h-10 w-10 flex-none place-items-center rounded-full bg-brand-700 text-2xl font-bold text-white shadow-card transition hover:bg-brand-800">‹</button>
+
+        <!-- Viewport: overflow hidden, track moves with translateX (see main.js) -->
+        <div id="reviewViewport" class="flex-1 overflow-hidden py-3">
+          <div id="reviewTrack" class="flex transition-transform duration-500 ease-out">
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user1.webp" onerror="this.onerror=null;this.src='assets/images/user1.svg'"
+                  alt="রাফিক হাসান" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"বাংলার আম সত্যিই অসাধারণ। পরিবার নিয়ে খুব উপভোগ করেছি। প্যাকেজিংও
+                    দারুণ ছিল।"</p>
+                  <p class="mt-1 text-sm font-bold">— রাফিক হাসান</p>
+                  <p class="text-xs">ঢাকা</p>
+                  <p class="text-mango-500" aria-label="৫ তারা">★★★★★</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user2.webp" onerror="this.onerror=null;this.src='assets/images/user2.svg'"
+                  alt="সুমাইয়া আক্তার" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"খুবই ভালো ও মিষ্টি আম, সঠিক সময়ে পেয়েছি। একদম তাজা ছিল।"</p>
+                  <p class="mt-1 text-sm font-bold">— সুমাইয়া আক্তার</p>
+                  <p class="text-xs">চট্টগ্রাম</p>
+                  <p class="text-mango-500" aria-label="৫ তারা">★★★★★</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user3.webp" onerror="this.onerror=null;this.src='assets/images/user3.svg'"
+                  alt="মাহমুদ হাসান" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"আমি আবার এমন আম অর্ডার দিবো ইনশাআল্লাহ। দাম ও মান দুটোই ঠিক ছিল।"</p>
+                  <p class="mt-1 text-sm font-bold">— মাহমুদ হাসান</p>
+                  <p class="text-xs">রাজশাহী</p>
+                  <p class="text-mango-500" aria-label="৫ তারা">★★★★★</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user1.webp" onerror="this.onerror=null;this.src='assets/images/user4.svg'"
+                  alt="তানভীর আহমেদ" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"হিমসাগরের স্বাদ ছোটবেলার কথা মনে করিয়ে দিলো। কোনো রাসায়নিকের গন্ধ
+                    নেই।"</p>
+                  <p class="mt-1 text-sm font-bold">— তানভীর আহমেদ</p>
+                  <p class="text-xs">খুলনা</p>
+                  <p class="text-mango-500" aria-label="৫ তারা">★★★★★</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user3.webp" onerror="this.onerror=null;this.src='assets/images/user5.svg'"
+                  alt="নুসরাত জাহান" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"ল্যাংড়া আম খুব রসালো ছিল। আত্মীয়দের উপহার হিসেবেও পাঠিয়েছি, সবাই
+                    খুশি।"</p>
+                  <p class="mt-1 text-sm font-bold">— নুসরাত জাহান</p>
+                  <p class="text-xs">সিলেট</p>
+                  <p class="text-mango-500" aria-label="৫ তারা">★★★★★</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-slide w-full flex-none px-1.5 sm:w-1/2 lg:w-1/3">
+              <div class="flex h-full gap-3 rounded-2xl bg-white/90 p-4 shadow-card">
+                <img src="assets/images/user2.webp" onerror="this.onerror=null;this.src='assets/images/user6.svg'"
+                  alt="ইমরান হোসেন" class="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand-200"
+                  loading="lazy" decoding="async" />
+                <div>
+                  <p class="text-sm leading-snug">"ডেলিভারি দ্রুত ছিল, আম নষ্ট হয়নি একটাও। সার্ভিস নিয়ে কোনো অভিযোগ
+                    নেই।"</p>
+                  <p class="mt-1 text-sm font-bold">— ইমরান হোসেন</p>
+                  <p class="text-xs">বরিশাল</p>
+                  <p class="text-mango-500" aria-label="৪ তারা">★★★★☆</p>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <button id="nextReview" aria-label="পরের রিভিউ"
+          class="z-10 grid h-10 w-10 flex-none place-items-center rounded-full bg-brand-700 text-2xl font-bold text-white shadow-card transition hover:bg-brand-800">›</button>
+      </div>
+
+      <!-- Dots (JS generates) -->
+      <div id="reviewDots" class="mt-4 flex justify-center gap-2"></div>
+    </section>
+
+    <!-- ===================== PROMISE ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-4 sm:px-8">
+      <div class="mb-3 flex justify-center">
+        <h2
+          class="rounded-full bg-brand-700 px-8 py-1.5 font-display text-xl font-extrabold text-white shadow-card sm:text-2xl">
+          আমাদের প্রতিশ্রুতি</h2>
+      </div>
+
+      <div
+        class="grid items-center gap-4 rounded-3xl bg-gradient-to-r from-brand-100 to-lime-100 p-4 shadow-card lg:grid-cols-[220px_1fr]">
+        <img src="assets/images/basket.webp" onerror="this.onerror=null;this.src='assets/images/basket-small.svg'"
+          alt="আমের ঝুড়ি" class="mx-auto hidden w-52 lg:block" loading="lazy" decoding="async" />
+        <ul
+          class="grid grid-cols-2 gap-4 text-center sm:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-brand-200">
+          <li class="flex flex-col items-center gap-2 px-2">
+            <span
+              class="grid h-16 w-16 place-items-center rounded-full bg-white text-brand-700 shadow-card transition duration-300 hover:-translate-y-1 hover:bg-brand-700 hover:text-white"><svg
+                class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 20h10" />
+                <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+                <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+                <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+              </svg></span>
+            <p class="text-sm font-bold sm:text-base">১০০% প্রাকৃতিক ও<br />রাসায়নিকমুক্ত আম</p>
+          </li>
+          <li class="flex flex-col items-center gap-2 px-2">
+            <span
+              class="grid h-16 w-16 place-items-center rounded-full bg-white text-brand-700 shadow-card transition duration-300 hover:-translate-y-1 hover:bg-brand-700 hover:text-white"><svg
+                class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+                <path d="M15 18H9" />
+                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                <circle cx="17" cy="18" r="2" />
+                <circle cx="7" cy="18" r="2" />
+              </svg></span>
+            <p class="text-sm font-bold sm:text-base">সারা দেশে<br />ডেলিভারি</p>
+          </li>
+          <li class="flex flex-col items-center gap-2 px-2">
+            <span
+              class="grid h-16 w-16 place-items-center rounded-full bg-white text-brand-700 shadow-card transition duration-300 hover:-translate-y-1 hover:bg-brand-700 hover:text-white"><svg
+                class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                <path
+                  d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+                <path d="m21 3 1 11h-2" />
+                <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                <path d="M3 4h8" />
+              </svg></span>
+            <p class="text-sm font-bold sm:text-base">বিশ্বাসযোগ্য<br />সেবা</p>
+          </li>
+          <li class="flex flex-col items-center gap-2 px-2">
+            <span
+              class="grid h-16 w-16 place-items-center rounded-full bg-white text-brand-700 shadow-card transition duration-300 hover:-translate-y-1 hover:bg-brand-700 hover:text-white"><svg
+                class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+                <path d="m15 9-6 6" />
+                <path d="M9 9h.01" />
+                <path d="M15 15h.01" />
+              </svg></span>
+            <p class="text-sm font-bold sm:text-base">সাশ্রয়ী মূল্য</p>
+          </li>
+          <li class="col-span-2 flex flex-col items-center gap-2 px-2 sm:col-span-1">
+            <span
+              class="grid h-16 w-16 place-items-center rounded-full bg-white text-brand-700 shadow-card transition duration-300 hover:-translate-y-1 hover:bg-brand-700 hover:text-white"><svg
+                class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" />
+                <path d="M21 16v2a4 4 0 0 1-4 4h-5" />
+              </svg></span>
+            <p class="text-sm font-bold sm:text-base">যেকোনো প্রয়োজনে<br />সাপোর্ট</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ + ORDER ===================== -->
+    <section id="order"
+      class="relative overflow-hidden bg-gradient-to-b from-transparent via-[#f4f9b0]/70 to-[#dff53f]/80">
+      <!-- Grid content (z-10: scene image-er upore thake) -->
+      <div
+        class="relative z-10 mx-auto grid max-w-7xl items-start gap-6 px-4 pb-24 pt-8 sm:px-8 lg:grid-cols-2 lg:pb-28">
+
+        <!-- FAQ -->
+        <div class="rounded-3xl bg-white/80 p-3 shadow-card">
+          <h2
+            class="flex items-center gap-2 rounded-full bg-brand-700 px-4 py-2 font-display text-xl font-extrabold text-white">
+            <span class="grid h-7 w-7 place-items-center rounded-full bg-white text-base text-brand-700">?</span> FAQ
+          </h2>
+          <div id="faqList" class="mt-3 space-y-2">
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                আম কতদিন পর্যন্ত ভালো থাকে? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">সঠিকভাবে সংরক্ষণ করলে পাকা আম ৫–৭ দিন পর্যন্ত ভালো থাকে।
+                কাঁচা আম ঘরের তাপমাত্রায় রেখে ধীরে ধীরে পাকাতে পারেন।</div>
+            </div>
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                সারা বাংলাদেশে ডেলিভারি আছে? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">হ্যাঁ, আমরা সারা বাংলাদেশে কুরিয়ারের মাধ্যমে ডেলিভারি দিই।
+              </div>
+            </div>
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                কোন পদ্ধতিতে পেমেন্ট করা যাবে? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">ক্যাশ অন ডেলিভারি এবং বিকাশ/নগদের মাধ্যমে পেমেন্ট করা যাবে।
+              </div>
+            </div>
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                পণ্য হাতে পেলে টাকা দেওয়া যাবে? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">হ্যাঁ, পণ্য হাতে পেয়ে দেখে টাকা পরিশোধ করতে পারবেন (ক্যাশ
+                অন ডেলিভারি)।</div>
+            </div>
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                অর্ডার ক্যান্সেল করা যাবে? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">পণ্য কুরিয়ারে হস্তান্তরের আগে ফোন করে অর্ডার ক্যান্সেল করা
+                যাবে।</div>
+            </div>
+            <div class="faq-item rounded-xl bg-white shadow-sm">
+              <button
+                class="faq-btn flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-base font-semibold"
+                aria-expanded="false">
+                ডেলিভারি কত দিনের মধ্যে পাবো? <span class="faq-icon text-2xl leading-none">+</span>
+              </button>
+              <div class="faq-body hidden px-4 pb-3 text-sm">সাধারণত অর্ডারের ২–৩ কর্মদিবসের মধ্যে ডেলিভারি দেওয়া হয়।
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ORDER FORM -->
+        <div class="rounded-3xl bg-white/90 p-3 shadow-card">
+          <h2
+            class="flex items-center justify-center gap-2 rounded-full bg-brand-700 px-4 py-2 font-display text-xl font-extrabold text-white">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-2.3 4.3A1 1 0 005.6 19H19" />
+            </svg>
+            অর্ডার করুন
+          </h2>
+
+          <form id="orderForm" novalidate class="mt-3 space-y-3 px-1 sm:px-2">
+            <!-- Mango rows with quantity stepper (JS fills) -->
+            <div id="orderItems"
+              class="divide-y divide-brand-100 overflow-hidden rounded-xl border border-brand-100 bg-white"></div>
+            <p class="px-1 text-xs text-brand-700">আম বেছে নিলে ১ কেজি যোগ হবে, তারপর + / − দিয়ে কেজি বদলান। বাদ দিতে
+              আবার চাপ দিন। একাধিক জাত অর্ডার করা যাবে।</p>
+
+            <div class="space-y-2.5">
+              <label class="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-3">
+                <span class="w-36 flex-none text-sm font-semibold">আপনার নাম <span class="text-red-600">*</span></span>
+                <input id="fName" type="text" placeholder="আপনার নাম লিখুন" autocomplete="name"
+                  class="w-full rounded-lg border border-brand-100 bg-lime-50 px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200" />
+              </label>
+              <label class="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-3">
+                <span class="w-36 flex-none text-sm font-semibold">মোবাইল নাম্বার <span
+                    class="text-red-600">*</span></span>
+                <input id="fPhone" type="tel" inputmode="numeric" placeholder="০১২XXXXXXXX" autocomplete="tel"
+                  class="w-full rounded-lg border border-brand-100 bg-lime-50 px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200" />
+              </label>
+              <label class="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-3">
+                <span class="w-36 flex-none text-sm font-semibold">জেলা <span class="text-red-600">*</span></span>
+                <select id="fDistrict"
+                  class="w-full rounded-lg border border-brand-100 bg-lime-50 px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200">
+                  <option value="">জেলা নির্বাচন করুন</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3">
+                <span class="w-36 flex-none text-sm font-semibold sm:pt-2">সম্পূর্ণ ঠিকানা <span
+                    class="text-red-600">*</span></span>
+                <textarea id="fAddress" rows="3" placeholder="গ্রাম/মহল্লা, থানা, উপজেলা ইত্যাদি সহ ঠিকানা লিখুন"
+                  autocomplete="street-address"
+                  class="w-full resize-y rounded-lg border border-brand-100 bg-lime-50 px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200"></textarea>
+              </label>
+              <label class="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3">
+                <span class="w-36 flex-none text-sm font-semibold sm:pt-2">বিশেষ নির্দেশ (ঐচ্ছিক)</span>
+                <textarea id="fNote" rows="2" placeholder="কোনো বিশেষ কথা থাকলে লিখুন..."
+                  class="w-full resize-y rounded-lg border border-brand-100 bg-lime-50 px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200"></textarea>
+              </label>
+            </div>
+
+            <!-- Totals -->
+            <dl class="space-y-1 border-t border-brand-100 pt-2 text-sm font-semibold">
+              <div class="flex justify-between">
+                <dt>সর্বমোট কেজি:</dt>
+                <dd id="sumKg">০ কেজি</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt>সাবটোটাল:</dt>
+                <dd id="sumSub">৳ ০</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt>ডেলিভারি চার্জ:</dt>
+                <dd id="sumDel">৳ ০</dd>
+              </div>
+              <div class="flex justify-between text-lg font-extrabold">
+                <dt>সর্বমোট:</dt>
+                <dd id="sumTotal">৳ ০</dd>
+              </div>
+            </dl>
+
+            <p id="formError" role="alert"
+              class="hidden rounded-lg bg-red-50 px-3 py-2 text-sm font-semibold text-red-700"></p>
+
+            <button type="submit"
+              class="flex w-full items-center justify-center gap-2 rounded-full bg-brand-700 py-2 text-base font-extrabold text-white shadow-card transition hover:bg-brand-800 active:scale-[0.99]">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-2.3 4.3A1 1 0 005.6 19H19" />
+              </svg>
+              অর্ডার নিশ্চিত করুন
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Design-er niche-r scene: mango + pata + soft pahar. Bam kone, ar dan kone-e pata -->
+      <img src="assets/images/scene-left.webp" alt="" aria-hidden="true"
+        class="pointer-events-none absolute bottom-0 left-0 z-0 w-full max-w-[560px] select-none lg:w-[46%]"
+        loading="lazy" decoding="async" />
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="contact" class="relative overflow-hidden bg-gradient-to-b from-brand-800 to-brand-900 text-white">
+    <!-- Mango tree leaves: design theke kata, duto kone-e (content-er pichone, click block kore na) -->
+    <img src="assets/images/footer-leaf-left.webp" alt="" aria-hidden="true"
+      class="pointer-events-none absolute bottom-0 left-0 z-0 w-16 select-none sm:w-24 lg:w-32" loading="lazy"
+      decoding="async" />
+    <img src="assets/images/footer-leaf-right.webp" alt="" aria-hidden="true"
+      class="pointer-events-none absolute bottom-0 right-0 z-0 w-16 select-none sm:w-24 lg:w-32" loading="lazy"
+      decoding="async" />
+    <div
+      class="relative z-10 mx-auto grid max-w-7xl gap-8 px-5 py-8 sm:px-8 md:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr] lg:px-32">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/footer-logo.webp" onerror="this.onerror=null;this.src='assets/images/logo.svg'" alt=""
+          aria-hidden="true" class="h-16 w-16 object-contain" loading="lazy" decoding="async" />
+        <div>
+          <p class="font-display text-3xl font-extrabold">বাংলার আম</p>
+          <p class="text-sm text-brand-100">প্রকৃতির দান, সুস্বাদে ভরপুর</p>
+        </div>
+      </div>
+
+      <div>
+        <p class="mb-2 font-bold">যোগাযোগ করুন</p>
+        <ul class="space-y-1.5 text-sm">
+          <li class="flex items-center gap-2"><span
+              class="grid h-8 w-8 flex-none place-items-center rounded-full bg-white/10 text-mango-300"><svg
+                class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg></span><a href="tel:01712340678" class="hover:underline">০১৭১২-৩৪০৬৭৮</a></li>
+          <li class="flex items-center gap-2"><span
+              class="grid h-8 w-8 flex-none place-items-center rounded-full bg-white/10 text-mango-300"><svg
+                class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg></span><a href="mailto:info@banglaram.com" class="hover:underline">info@banglaram.com</a></li>
+          <li class="flex items-center gap-2"><span
+              class="grid h-8 w-8 flex-none place-items-center rounded-full bg-white/10 text-mango-300"><svg
+                class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+              </svg></span>কুষ্টিয়া, বাংলাদেশ</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="mb-2 font-bold">আমাদের সাথে থাকুন</p>
+        <div class="flex gap-4 pt-8">
+          <a href="#" aria-label="Facebook"
+            class="bg-[#1877f2] group relative grid h-12 w-12 place-items-center rounded-full text-white transition-all duration-300 ease-out hover:-translate-y-2 hover:rotate-[10deg] hover:scale-110 hover:bg-white hover:text-[#1877f2] hover:shadow-[0_10px_25px_-5px_#1877f2]">
+            <span
+              class="absolute inset-0 rounded-full opacity-0 group-hover:animate-ping group-hover:opacity-60 bg-[#1877f2]"></span>
+            <span class="relative transition-transform duration-300 group-hover:scale-110"><svg class="h-6 w-6"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg></span>
+            <span
+              class="pointer-events-none absolute -bottom-9 rounded-md bg-white px-2 py-0.5 text-xs font-bold text-brand-900 opacity-0 shadow transition duration-300 group-hover:translate-y-1 group-hover:opacity-100">Facebook</span>
+          </a>
+          <a href="#" aria-label="YouTube"
+            class="bg-[#ff0000] group relative grid h-12 w-12 place-items-center rounded-full text-white transition-all duration-300 ease-out hover:-translate-y-2 hover:rotate-[10deg] hover:scale-110 hover:bg-white hover:text-[#ff0000] hover:shadow-[0_10px_25px_-5px_#ff0000]">
+            <span
+              class="absolute inset-0 rounded-full opacity-0 group-hover:animate-ping group-hover:opacity-60 bg-[#ff0000]"></span>
+            <span class="relative transition-transform duration-300 group-hover:scale-110"><svg class="h-6 w-6"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                <path d="m10 15 5-3-5-3z" />
+              </svg></span>
+            <span
+              class="pointer-events-none absolute -bottom-9 rounded-md bg-white px-2 py-0.5 text-xs font-bold text-brand-900 opacity-0 shadow transition duration-300 group-hover:translate-y-1 group-hover:opacity-100">YouTube</span>
+          </a>
+          <a href="https://wa.me/8801712340678" aria-label="WhatsApp"
+            class="bg-[#25d366] group relative grid h-12 w-12 place-items-center rounded-full text-white transition-all duration-300 ease-out hover:-translate-y-2 hover:rotate-[10deg] hover:scale-110 hover:bg-white hover:text-[#25d366] hover:shadow-[0_10px_25px_-5px_#25d366]">
+            <span
+              class="absolute inset-0 rounded-full opacity-0 group-hover:animate-ping group-hover:opacity-60 bg-[#25d366]"></span>
+            <span class="relative transition-transform duration-300 group-hover:scale-110">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+                <path
+                  d="M12.04 2C6.53 2 2.05 6.48 2.05 11.99c0 1.76.46 3.48 1.33 5L2 22l5.13-1.34a9.94 9.94 0 0 0 4.91 1.29h.01c5.51 0 10-4.48 10-9.99A9.94 9.94 0 0 0 12.04 2Zm0 18.26a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.05.8.81-2.97-.2-.31a8.26 8.26 0 1 1 6.97 3.82Zm4.54-6.2c-.25-.13-1.48-.73-1.71-.81-.23-.09-.4-.13-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.25-1.49-1.4-1.74-.15-.25-.02-.39.11-.52.11-.11.25-.3.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.21-.49-.41-.42-.57-.43h-.49c-.17 0-.44.06-.67.32-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.42 1.43.54.6.19 1.15.17 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.1-.23-.16-.48-.29Z" />
+              </svg>
+            </span>
+            <span
+              class="pointer-events-none absolute -bottom-9 rounded-md bg-white px-2 py-0.5 text-xs font-bold text-brand-900 opacity-0 shadow transition duration-300 group-hover:translate-y-1 group-hover:opacity-100">WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex items-center md:col-span-2 lg:col-span-1 lg:border-l lg:border-brand-700 lg:pl-8">
+        <p class="font-display text-xl font-bold italic">দেশি আমের স্বাদ<br />সবার সাথে পৌঁছে যাক</p>
+      </div>
+    </div>
+
+    <div class="relative z-10 border-t border-brand-700 py-3 text-center text-sm">
+      © ২০২৫ বাংলার আম | সর্বস্বত্ব সংরক্ষিত | <span
+        class="inline-block h-3 w-5 rounded-sm bg-green-700 align-middle ring-1 ring-white/30"><span
+          class="mx-auto mt-[3px] block h-1.5 w-1.5 rounded-full bg-red-600"></span></span>
+    </div>
+  </footer>
+
+  <!-- ===================== ORDER SUCCESS MODAL ===================== -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4" role="dialog"
+    aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-md rounded-3xl bg-white p-5 shadow-2xl">
+      <div class="mb-2 grid h-14 w-14 place-items-center rounded-full bg-brand-100 text-3xl">🥭</div>
+      <h3 id="modalTitle" class="font-display text-2xl font-extrabold text-brand-700">আপনার অর্ডারটি তৈরি হয়েছে!</h3>
+      <pre id="modalSummary"
+        class="mt-3 max-h-60 overflow-auto whitespace-pre-wrap rounded-xl bg-lime-50 p-3 font-sans text-sm"></pre>
+      <div class="mt-4 flex flex-col gap-2 sm:flex-row">
+        <a id="waLink" target="_blank" rel="noopener"
+          class="flex-1 rounded-full bg-[#25d366] px-4 py-2.5 text-center font-bold text-white">WhatsApp-এ পাঠান</a>
+        <button id="modalClose" class="flex-1 rounded-full bg-brand-100 px-4 py-2.5 font-bold text-brand-800">বন্ধ
+          করুন</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

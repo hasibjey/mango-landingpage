@@ -1,0 +1,4 @@
+/* Shudhu Tailwind directive. Kono raw CSS nai — sob style HTML-e Tailwind class diye. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
